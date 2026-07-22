@@ -3,6 +3,9 @@
   publish = "dist"
   functions = "netlify/functions"
 
+[build.environment]
+  NODE_VERSION = "20"
+
 # Rutas de la API -> funciones serverless
 [[redirects]]
   from = "/api/*"

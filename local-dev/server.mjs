@@ -7,12 +7,12 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
-const __dirname = path.dirname(fileURLToPath(import.meta.url))
+const _dirname = path.dirname(fileURLToPath(import.meta.url))
 const PORT = 8787
 
 // Carga simple de variables desde el archivo .env (sin depender de librerías externas)
 function loadEnv() {
-    const envPath = path.join(__dirname, '..', '.env')
+    const envPath = path.join(_dirname, '..', '.env')
     if (!fs.existsSync(envPath)) {
         console.warn('\n  ⚠ No encontré un archivo .env en la raíz del proyecto.')
         console.warn('    Copiá .env.example a .env y definí ADMIN_PASSWORD antes de continuar.\n')

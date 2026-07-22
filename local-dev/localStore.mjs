@@ -5,8 +5,8 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
-const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const DATA_FILE = path.join(__dirname, 'data.json')
+const _dirname = path.dirname(fileURLToPath(import.meta.url))
+const DATA_FILE = path.join(_dirname, 'data.json')
 
 function loadData() {
     try {
